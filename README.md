@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on Data Analytics<br>I am pursuing B.Tech in Computer engineering<br>Looking to work on big projects
+Currently working on Data Analytics<br>Pursuing B.Tech in Computer engineering<br>Looking to work on big projects
 
 
 ## 🌐 Socials:

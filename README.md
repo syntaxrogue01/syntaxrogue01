@@ -1,5 +1,5 @@
 # 🧑‍💻 About Me:
-Currently working on Data Analytics<br>Pursuing B.Tech in Computer engineering<br>Looking to work on big projects
+Computer Enthusiast
 
 
 ## 🌐 Socials:
